@@ -1,20 +1,36 @@
+
 # 🌐 Gowtham K | Personal Portfolio
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AI-Generative%20AI-blueviolet?style=for-the-badge](https://img.shields.io/badge/AI-Generative%20AI-blueviolet?style=for-the-badge)" alt="AI and Generative AI"/>   \<img src="[https://img.shields.io/badge/Software-Development-blue?style=for-the-badge](https://img.shields.io/badge/Software-Development-blue?style=for-the-badge)" alt="Software Development"/>   \<img src="[https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge](https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge)" alt="Portfolio Live"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Generative%20AI-blueviolet?style=for-the-badge" alt="AI and Generative AI">
+  <img src="https://img.shields.io/badge/Software-Development-blue?style=for-the-badge" alt="Software Development">
+  <img src="https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge" alt="Portfolio Live">
+</p>
 
-\<h3 align="center">   AI & Generative AI Developer | Software Engineering \</h3>
+<h3 align="center">AI & Generative AI Developer | Software Engineering</h3>
 
-\<p align="center">   A personal portfolio showcasing my technical skills, projects, certifications,   leadership experience, and continuous learning journey in technology. \</p>
+<p align="center">
+  A showcase of my technical skills, projects, certifications, academic journey, and leadership experience.
+</p>
 
-\<p align="center">   \<a href="[https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/](https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/)">     \<strong>🚀 Explore My Live Portfolio\</strong>   \</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/gowthamvanjimuthu-cyber](https://github.com/gowthamvanjimuthu-cyber)">     \<strong>💻 GitHub Profile\</strong>   \</a> \</p>
+<p align="center">
+  <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/">
+    <img src="https://img.shields.io/badge/Explore%20Portfolio-Visit%20Website-2ea44f?style=for-the-badge" alt="Explore Portfolio">
+  </a>
+  <a href="https://github.com/gowthamvanjimuthu-cyber">
+    <img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile">
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am an **Artificial Intelligence and Data Science undergraduate at Coimbatore Institute of Technology (2024–2028)**, interested in developing practical software solutions and exploring the possibilities of Artificial Intelligence and Generative AI.
+I am an **Artificial Intelligence and Data Science undergraduate at Coimbatore Institute of Technology (2024–2028)**, passionate about developing practical software applications and exploring Artificial Intelligence and Generative AI.
 
-My technical interests and hands-on experience include:
+My interests focus on combining software engineering principles with intelligent technologies to build useful, scalable, and user-oriented solutions.
+
+My technical interests include:
 
 - Artificial Intelligence and Generative AI
 - Retrieval-Augmented Generation (RAG) and Large Language Models
@@ -25,78 +41,109 @@ My technical interests and hands-on experience include:
 
 Beyond technical development, I actively participate in student leadership, technical event coordination, and community initiatives.
 
-I am interested in opportunities that allow me to learn, innovate, collaborate, and contribute to meaningful technology solutions.
+**My goal:** To continuously strengthen my engineering skills and contribute to meaningful technology solutions.
 
 ---
 
-## ✨ Portfolio Highlights
+## 🎓 Education
 
-| Section             | What You Can Explore                                              |
-| ------------------- | ----------------------------------------------------------------- |
-| 👨‍💻 About Me      | Academic background, interests, and career direction              |
-| 🛠 Technical Skills | Programming, AI, Generative AI, frameworks, and tools             |
-| 🚀 Projects         | Academic, personal, AI-powered, and software development projects |
-| 🎓 Education        | Academic qualifications and achievements                          |
-| 📜 Certifications   | Professional courses, certifications, and learning achievements   |
-| 🏆 Leadership       | Positions of responsibility and extracurricular contributions     |
-| 🤝 Activities       | Technical events, coordination, and community initiatives         |
+| Qualification | Institution | Academic Details |
+|---|---|---|
+| B.Tech – Artificial Intelligence and Data Science | Coimbatore Institute of Technology | 2024–2028 · CGPA: 8.69/10 |
+| Higher Secondary Certificate (HSC) | Rayar Kalvi Nilayam, Tiruppur | 2024 · 91.67% |
+
+---
+
+## 🛠 Technical Skills
+
+### Programming Languages
+`Python` `C` `C++`
+
+### Artificial Intelligence & Generative AI
+`Artificial Intelligence` `Machine Learning` `Generative AI` `RAG` `LLMs` `Prompt Engineering`
+
+### Frameworks & Web Development
+`FastAPI` `Flask` `React.js` `Next.js` `HTML5` `CSS3` `JavaScript` `TypeScript`
+
+### Databases & Information Retrieval
+`SQL` `SQLite` `ChromaDB` `Supabase`
+
+### Tools & Platforms
+`Git` `GitHub` `Microsoft Learn`
 
 ---
 
 ## 🚀 Featured Project Areas
 
-Some of the development areas represented in my portfolio include:
+My portfolio showcases projects across AI, software development, data-driven applications, and connected technologies.
 
-- **Generative AI & RAG Applications** – Knowledge assistants and intelligent information retrieval systems.
-- **Full-Stack Development** – Interactive web applications with frontend and backend integration.
-- **IoT-Based Solutions** – Accident detection and emergency alert systems.
-- **Interactive Applications** – Browser-based games and Python GUI applications.
-- **Data-Driven Applications** – Analytics and practical problem-solving solutions.
+| Project Area | Description |
+|---|---|
+| 🤖 Generative AI & RAG | Knowledge assistants and intelligent information retrieval applications |
+| 💻 Full-Stack Development | Interactive applications with frontend and backend integration |
+| 🌐 IoT Solutions | Accident detection and emergency alert systems |
+| 🎮 Interactive Applications | Browser-based games and Python GUI applications |
+| 📊 Data-Driven Applications | Analytics and practical problem-solving applications |
 
-Visit the portfolio to explore individual project descriptions, technologies, and available demonstrations.
+Visit my portfolio to explore project descriptions, technology choices, and available demonstrations.
+
+<p align="center">
+  <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/">
+    <img src="https://img.shields.io/badge/View%20All%20Projects-Explore%20Portfolio-blue?style=for-the-badge" alt="View All Projects">
+  </a>
+</p>
 
 ---
 
-## 🛠 Technology Stack
+## 🏆 Certifications & Achievements
 
-### Programming Languages
+My portfolio includes certifications, technical learning achievements, and programming accomplishments.
 
-`Python` `C` `C++`
+Some areas represented include:
 
-### Artificial Intelligence & Generative AI
+- SQL and Relational Databases
+- Microsoft AI learning pathway
+- Ethical Web Hacking workshop
+- AI and technology lecture series
+- English proficiency certification
+- Competitive programming practice and achievements
 
-`Machine Learning` `Generative AI` `RAG` `LLMs` `Prompt Engineering`
+For the complete certification details, issuing organizations, and achievements, visit the portfolio.
 
-### Frameworks & Web Development
+---
 
-`FastAPI` `Flask` `React.js` `Next.js` `HTML5` `CSS3` `JavaScript` `TypeScript`
+## 🤝 Leadership & Activities
 
-### Databases & Retrieval
+I actively participate in student organizations, event coordination, and community initiatives.
 
-`SQL` `SQLite` `ChromaDB` `Supabase`
+My experience includes:
 
-### Tools & Platforms
+- Internal Affairs Director – Quiz Club, CIT
+- Blood Bank Coordinator – NSS Club, CIT
+- Technical event coordination and student engagement
+- Community initiatives and team leadership
 
-`Git` `GitHub` `Microsoft Learn`
+These experiences have helped me develop communication, collaboration, organization, and leadership skills.
 
 ---
 
 ## 🎨 Design & Development
 
-This portfolio is developed using:
+This portfolio is designed to present my professional profile through a clean, responsive, and interactive interface.
 
-- **HTML5** – Website structure and content
-- **CSS3** – Styling, responsive layouts, and visual effects
-- **JavaScript** – Interactive functionality
-- **GitHub Pages** – Static website hosting and deployment
-
-The website is designed to provide a clear and accessible overview of my technical profile and development work.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure and content |
+| CSS3 | Styling, responsive layouts, and visual effects |
+| JavaScript | Interactive functionality |
+| Git & GitHub | Version control and source code management |
+| GitHub Pages | Website hosting and deployment |
 
 ---
 
 ## ⚙️ Run Locally
 
-Follow these steps to run the portfolio on your local machine.
+You can run this portfolio locally by following these steps.
 
 **1. Clone the repository**
 
@@ -110,11 +157,11 @@ git clone https://github.com/gowthamvanjimuthu-cyber/Gowtham-K-Portfolio.git
 cd Gowtham-K-Portfolio
 ```
 
-**3. Open the website**
+**3. Launch the website**
 
 Open `index.html` in your preferred web browser.
 
-Alternatively, open the project folder in Visual Studio Code and use the Live Server extension.
+Alternatively, use Visual Studio Code with the Live Server extension.
 
 ---
 
@@ -122,14 +169,28 @@ Alternatively, open the project folder in Visual Studio Code and use the Live Se
 
 The portfolio is hosted using **GitHub Pages**.
 
-🔗 **Live Website:**
-[https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/](https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/)
+<p align="center">
+  <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Website-brightgreen?style=for-the-badge" alt="Live Portfolio">
+  </a>
+</p>
+
+🔗 **Live Website:**  
+https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/
 
 ---
 
 ## 📬 Connect With Me
 
-\<p align="center">   \<a href="mailto\:gowthamvanjimuthu\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://github.com/gowthamvanjimuthu-cyber](https://github.com/gowthamvanjimuthu-cyber)">     \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20Profile-black?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a> \</p>
+<p>
+  📧 <strong>Email:</strong>
+  <a href="mailto:gowthamvanjimuthu@gmail.com">gowthamvanjimuthu@gmail.com</a>
+</p>
+
+<p>
+  💻 <strong>GitHub:</strong>
+  <a href="https://github.com/gowthamvanjimuthu-cyber">github.com/gowthamvanjimuthu-cyber</a>
+</p>
 
 ---
 
@@ -141,8 +202,8 @@ Please contact me before reusing or redistributing substantial portions of the d
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Designed and Developed by Gowtham K\</strong>
-&#x20; \<br/>
-&#x20; \<sub>Building • Learning • Innovating\</sub>
-\</p>
+<p align="center">
+  <strong>Designed and Developed by Gowtham K</strong>
+  <br>
+  <em>Building • Learning • Innovating</em>
+</p>
