@@ -57,7 +57,7 @@ Beyond technical development, I actively participate in student leadership, tech
 ## 🛠 Technical Skills
 
 ### Programming Languages
-`Python` `C` `C++`
+`Python` `C` 
 
 ### Artificial Intelligence & Generative AI
 `Artificial Intelligence` `Machine Learning` `Generative AI` `RAG` `LLMs` `Prompt Engineering`
@@ -87,11 +87,17 @@ My portfolio showcases projects across AI, software development, data-driven app
 
 Visit my portfolio to explore project descriptions, technology choices, and available demonstrations.
 
+
 <p align="center">
   <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/">
-    <img src="https://img.shields.io/badge/View%20All%20Projects-Explore%20Portfolio-blue?style=for-the-badge" alt="View All Projects">
+    <img src="https://img.shields.io/badge/Explore-Portfolio-blue?style=for-the-badge" alt="Explore Portfolio">
+  </a>
+
+  <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/#projects">
+    <img src="https://img.shields.io/badge/View-All%20Projects-brightgreen?style=for-the-badge" alt="View All Projects">
   </a>
 </p>
+
 
 ---
 
@@ -140,6 +146,7 @@ This portfolio is designed to present my professional profile through a clean, r
 | GitHub Pages | Website hosting and deployment |
 
 ---
+
 
 ## ⚙️ Run Locally
 
