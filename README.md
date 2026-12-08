@@ -89,10 +89,6 @@ Visit my portfolio to explore project descriptions, technology choices, and avai
 
 
 <p align="center">
-  <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/">
-    <img src="https://img.shields.io/badge/Explore-Portfolio-blue?style=for-the-badge" alt="Explore Portfolio">
-  </a>
-
   <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/#projects">
     <img src="https://img.shields.io/badge/View-All%20Projects-brightgreen?style=for-the-badge" alt="View All Projects">
   </a>
@@ -101,20 +97,25 @@ Visit my portfolio to explore project descriptions, technology choices, and avai
 
 ---
 
+
 ## 🏆 Certifications & Achievements
 
-My portfolio includes certifications, technical learning achievements, and programming accomplishments.
+Continuously expanding my technical knowledge through professional learning, certifications, and practical programming challenges.
 
-Some areas represented include:
+**Key Areas of Learning**
 
-- SQL and Relational Databases
-- Microsoft AI learning pathway
-- Ethical Web Hacking workshop
-- AI and technology lecture series
-- English proficiency certification
-- Competitive programming practice and achievements
+- 🤖 Artificial Intelligence & Generative AI
+- 💻 Programming, SQL & Database Technologies
+- 🔐 Cybersecurity & Ethical Hacking
+- 🌐 Technology Workshops & Technical Learning
+- 🥇 Competitive Programming & Problem Solving
 
-For the complete certification details, issuing organizations, and achievements, visit the portfolio.
+<p align="center">
+  <a href="https://gowthamvanjimuthu-cyber.github.io/Gowtham-K-Portfolio/#certifications">
+    <img src="https://img.shields.io/badge/View-All%20Certifications-brightgreen?style=for-the-badge" alt="View All Certifications">
+  </a>
+</p>
+
 
 ---
 
